@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Hub de Ferramentas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0f172a; color: white; font-family: sans-serif; }
+        .card:hover { transform: translateY(-5px); transition: 0.3s; }
+    </style>
+</head>
+<body class="p-8">
+
+    <header class="max-w-4xl mx-auto text-center mb-12">
+        <h1 class="text-4xl font-bold mb-2">Toolbox Personalizada</h1>
+        <p class="text-slate-400">Acesso rápido às minhas aplicações e ferramentas essenciais.</p>
+    </header>
+
+    <main class="max-w-4xl mx-auto">
+        <h2 class="text-xl font-semibold mb-4 border-b border-slate-700 pb-2">🚀 Produtividade</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
+            <a href="https://notion.so" target="_blank" class="card bg-slate-800 p-4 rounded-xl border border-slate-700 hover:border-blue-500">
+                <h3 class="font-bold text-blue-400">Notion</h3>
+                <p class="text-sm text-slate-400">Notas e organização.</p>
+            </a>
+            <a href="https://trello.com" target="_blank" class="card bg-slate-800 p-4 rounded-xl border border-slate-700 hover:border-blue-500">
+                <h3 class="font-bold text-blue-400">Trello</h3>
+                <p class="text-sm text-slate-400">Gestão de tarefas.</p>
+            </a>
+        </div>
+
+        <h2 class="text-xl font-semibold mb-4 border-b border-slate-700 pb-2">🤖 Inteligência Artificial</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
+            <a href="https://gemini.google.com" target="_blank" class="card bg-slate-800 p-4 rounded-xl border border-slate-700 hover:border-purple-400">
+                <h3 class="font-bold text-purple-400">Gemini</h3>
+                <p class="text-sm text-slate-400">Assistente IA da Google.</p>
+            </a>
+            <a href="https://chatgpt.com" target="_blank" class="card bg-slate-800 p-4 rounded-xl border border-slate-700 hover:border-purple-400">
+                <h3 class="font-bold text-purple-400">ChatGPT</h3>
+                <p class="text-sm text-slate-400">Modelo de linguagem OpenAI.</p>
+            </a>
+        </div>
+    </main>
+
+</body>
+</html>
